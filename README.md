@@ -1,2 +1,2 @@
-# Tugas-haki-lisensi-decha
-Tugas untuk membuat lisensi haki
+# Tugas
+<img src="Logo bsl.jpg">
